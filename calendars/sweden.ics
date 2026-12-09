@@ -276,4 +276,15 @@ LOCATION:xFlow\, Herkulesvägen\, Jönköping\, Sweden
 ORGANIZER;CN="xFlow Parkour";PHONE=;WEBSITE=xflow.se/xjam:MAILTO:erik@xflo
  w.se
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kipa Winter Jam
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270122
+UID:4272925
+DESCRIPTION:<p>Join KIPA at Malmö ParkourKlubb in Sweden for a weekend fu
+ ll of training\, workshops\, live DJs and good vibes!&nbsp\;</p></br>\n<p>
+ Price: 32€</p>\n<p>Food: not included</p>\n<p>Accomodation: yes</p>
+LOCATION:Kopparbergsgatan 6C\, 214 44 Malmö\, Sweden
+ORGANIZER;CN=KIPA;PHONE=;WEBSITE=kipamagazine on instagram:MAILTO:
+END:VEVENT
 END:VCALENDAR

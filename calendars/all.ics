@@ -8552,6 +8552,17 @@ ORGANIZER;CN="In Motion Academy";PHONE=;WEBSITE="https://imacademy.cz/en/b
  rno/event/winterjam":MAILTO:
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Kipa Winter Jam
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270122
+UID:4272925
+DESCRIPTION:<p>Join KIPA at Malmö ParkourKlubb in Sweden for a weekend fu
+ ll of training\, workshops\, live DJs and good vibes!&nbsp\;</p></br>\n<p>
+ Price: 32€</p>\n<p>Food: not included</p>\n<p>Accomodation: yes</p>
+LOCATION:Kopparbergsgatan 6C\, 214 44 Malmö\, Sweden
+ORGANIZER;CN=KIPA;PHONE=;WEBSITE=kipamagazine on instagram:MAILTO:
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Gizmo Style Battles 2027
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270517
