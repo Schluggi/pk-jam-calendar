@@ -3329,6 +3329,33 @@ ORGANIZER;CN="Parkour Hannover";PHONE=;WEBSITE=:MAILTO:parkour.30159@gmail
  .com
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Map Jam
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261219
+UID:4274388
+DESCRIPTION:<p>Come and train with us all day on 19.12.2026 in our fairly 
+ new parkour gym “MAP” in Munich.&nbsp\;</p></br>\n<p>Important: The gy
+ m is open to the public\, which means it can be booked out\, spontaneous e
+ ntries are not guaranteed. Therefore\, get an online ticket on the <a rel=
+ "noopener noreferrer" target="_blank" href="https://shop.map.olympiapark.d
+ e/onlineshop/de/home"><strong>Munich Action Park website</strong></a> &nbs
+ p\;and choose the 3h session for 8€. Choose a starting time of your liki
+ ng\, but DO NOT come before your chosen starting time! Parkour jam guests 
+ are allowed to stay all day\, even if the ticket says only 3 hours. You ca
+  use all areas\, including Parkour\, Ninja Warrior\, Calisthenics and Boul
+ dering. The gym opens at 10:00 and closes at 20:00 - and I guess we will n
+ ot show up before midday\, to be honest. :D See you there! &lt\;3</p></br>
+ \n<p>If you’re coming from further away and coming for the weekend\, of 
+ course you can train in this gym on Friday (open till 22:00) and Sunday (o
+ pen 10 - 22:00) as well\, BUT to normal conditions\, it means each ticket 
+ gets you 3 hours of training on those days. :) We can’t offer accommodat
+ ion\, though\, so ask around \;)</p></br>\n<p>Price: 8€</p>\n<p>Food: no
+ t included</p>\n<p>Accomodation: not included\, ask locals</p>
+LOCATION:Spiridon-Louis-Ring 3\, 80809 München\, Germany
+ORGANIZER;CN="Free Arts of Movement, Matttma, MAP";PHONE=;WEBSITE="https:/
+ /shop.map.olympiapark.de/onlineshop/de/home":MAILTO:
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ice-H Jam
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261220

@@ -8192,20 +8192,6 @@ ORGANIZER;CN="Social Kick Movement";PHONE=;WEBSITE=:MAILTO:@socialkickmove
  ment
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wrocław Takeover
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260919
-UID:3913850
-DESCRIPTION:<p>Crappy Boiz are back with WROCŁAW TAKEOVER 2<br>\n<br>\nWh
- at’s waiting for you:<br>\n<br>\n-Two days of jammin in Wrocław<br>\n-S
- treet challenges for everyone<br>\n-Side quests with prizes <br>\n-screeni
- ngs <br>\n-Afterparty<br>\n-Crappy pop-up shop<br>\n<br>\nsave the date 19
- .09-20.09<br>\n<br>\nMORE INFO SOON</p>
-LOCATION:Wrocław\, Poland
-ORGANIZER;CN="Crappy Boiz";PHONE=;WEBSITE="https://www.instagram.com/p/Das
- aOC6gwvH/?igsh=MWx6dHBjMjB1eHZ2Zw%3D%3D":MAILTO:
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Most Wanted Jam
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260921
@@ -8226,6 +8212,20 @@ DESCRIPTION:<p>Erste Ausgabe des „MOST WANTED JAM“</p></br>\n<p>Eine z
 LOCATION:Amstetten\, Austria
 ORGANIZER;CN="Simon Wöginger";PHONE=;WEBSITE=@simon_woegi:MAILTO:woeginge
  rsimon1999@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wrocław Takeover
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260919
+UID:3913850
+DESCRIPTION:<p>Crappy Boiz are back with WROCŁAW TAKEOVER 2<br>\n<br>\nWh
+ at’s waiting for you:<br>\n<br>\n-Two days of jammin in Wrocław<br>\n-S
+ treet challenges for everyone<br>\n-Side quests with prizes <br>\n-screeni
+ ngs <br>\n-Afterparty<br>\n-Crappy pop-up shop<br>\n<br>\nsave the date 19
+ .09-20.09<br>\n<br>\nMORE INFO SOON</p>
+LOCATION:Wrocław\, Poland
+ORGANIZER;CN="Crappy Boiz";PHONE=;WEBSITE="https://www.instagram.com/p/Das
+ aOC6gwvH/?igsh=MWx6dHBjMjB1eHZ2Zw%3D%3D":MAILTO:
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Steel City Jam
@@ -8249,47 +8249,6 @@ DESCRIPTION:<p>Jam and screening of "Pousser la machine"</p></br>\n<p>for
  more information check @bricepoule instagram account</p>
 LOCATION:64200 Biarritz\, France
 ORGANIZER;CN="Brice Poule";PHONE=;WEBSITE=@bricepoule:MAILTO:
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rt - Malaga
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261026
-UID:4080156
-DESCRIPTION:<p>A weekend to get moving together&nbsp\;</p></br>\n<p>An RT 
- (Traceurs’ Meet-up) is a gathering of parkour practitioners. We train at
-  the best spots in the city\, head out into the countryside and share what
-  this sport has given us. This edition is open to the national and interna
- tional community\, with the best weather in Europe for getting active outd
- oors in the middle of October. &nbsp\;</p></br>\n<p>Weekend programme</p>\
- n<p>Provisional and 100% live. The exact locations and any changes will be
-  announced via the WhatsApp group. &nbsp\;</p></br>\n<p>Proposed workshops
- &nbsp\;</p>\n<p>Two workshops in the pipeline\, yet to be confirmed. Here
- ’s what’s in the pipeline:&nbsp\;</p>\n<p>Creativity&nbsp\;</p>\n<p>Fi
- nd your own movement. With Paul (sympanic.parkour) &nbsp\;</p></br>\n<p>Pe
- rformance</p>\n<p>Strength\, control and power. With Alain (tot.move) &nbs
- p\;</p></br>\n<p>RT MÁLAGA Reunión de Traceurs · 24–25 octubre &nbsp\
- ;¿Questions? plataformapepadd@gmail.com · 677 620 665</p></br>\n<p>Price
- : free</p>\n<p>Food: not included</p>\n<p>Accomodation: possible</p>
-LOCATION:Málaga\, Province of Málaga\, Spain
-ORGANIZER;CN="Parkour Movers, DAPP, Team Coast, Parkour Costa del Sol und 
- PEPADD";PHONE=;WEBSITE="https://clasesdeparkour.es/rt-parkour-malaga/":MAI
- LTO:eggert-frederick@web.de
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Autumn Jam Stamboliyski
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261024
-UID:4091781
-DESCRIPTION:<p>On the 24th of October we will have a jam at the parkour pa
- rk in Stamboliyski\, Bulgaria. The starting time is 10:00 AM. We try to ha
- ve at least 2 jams a year across Bulgaria to stay in touch with old friend
- s and meet new faces. We will be really happy if you come to train with us
-  and visit our country.</p></br>\n<p>Price: free</p>\n<p>Food: not include
- d</p>\n<p>Accomodation: No (but let us know if you are coming and we will 
- try to host you)</p>
-LOCATION:4210\, Bulgaria
-ORGANIZER;CN="Valentina Lilova, Nikola Harapov, Recreate parkour";PHONE=;W
- EBSITE=:MAILTO:valentina.lilova98@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Autumn Jam - Parkourhalle Lani
@@ -8330,6 +8289,47 @@ GEO:51.9904;7.66672
 LOCATION:Parkourhalle Lani\, Rudolf-Diesel-Straße\, Ost\, Germany
 ORGANIZER;CN="Parkourhalle Lani";PHONE=;WEBSITE=www.parkourhalle-lani.de:M
  AILTO:
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Autumn Jam Stamboliyski
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261024
+UID:4091781
+DESCRIPTION:<p>On the 24th of October we will have a jam at the parkour pa
+ rk in Stamboliyski\, Bulgaria. The starting time is 10:00 AM. We try to ha
+ ve at least 2 jams a year across Bulgaria to stay in touch with old friend
+ s and meet new faces. We will be really happy if you come to train with us
+  and visit our country.</p></br>\n<p>Price: free</p>\n<p>Food: not include
+ d</p>\n<p>Accomodation: No (but let us know if you are coming and we will 
+ try to host you)</p>
+LOCATION:4210\, Bulgaria
+ORGANIZER;CN="Valentina Lilova, Nikola Harapov, Recreate parkour";PHONE=;W
+ EBSITE=:MAILTO:valentina.lilova98@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rt - Malaga
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261026
+UID:4080156
+DESCRIPTION:<p>A weekend to get moving together&nbsp\;</p></br>\n<p>An RT 
+ (Traceurs’ Meet-up) is a gathering of parkour practitioners. We train at
+  the best spots in the city\, head out into the countryside and share what
+  this sport has given us. This edition is open to the national and interna
+ tional community\, with the best weather in Europe for getting active outd
+ oors in the middle of October. &nbsp\;</p></br>\n<p>Weekend programme</p>\
+ n<p>Provisional and 100% live. The exact locations and any changes will be
+  announced via the WhatsApp group. &nbsp\;</p></br>\n<p>Proposed workshops
+ &nbsp\;</p>\n<p>Two workshops in the pipeline\, yet to be confirmed. Here
+ ’s what’s in the pipeline:&nbsp\;</p>\n<p>Creativity&nbsp\;</p>\n<p>Fi
+ nd your own movement. With Paul (sympanic.parkour) &nbsp\;</p></br>\n<p>Pe
+ rformance</p>\n<p>Strength\, control and power. With Alain (tot.move) &nbs
+ p\;</p></br>\n<p>RT MÁLAGA Reunión de Traceurs · 24–25 octubre &nbsp\
+ ;¿Questions? plataformapepadd@gmail.com · 677 620 665</p></br>\n<p>Price
+ : free</p>\n<p>Food: not included</p>\n<p>Accomodation: possible</p>
+LOCATION:Málaga\, Province of Málaga\, Spain
+ORGANIZER;CN="Parkour Movers, DAPP, Team Coast, Parkour Costa del Sol und 
+ PEPADD";PHONE=;WEBSITE="https://clasesdeparkour.es/rt-parkour-malaga/":MAI
+ LTO:eggert-frederick@web.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ollerup Parkour Week & Jam
@@ -8484,6 +8484,33 @@ GEO:51.42314229999999;5.462289699999999
 LOCATION:Eindhoven\, Netherlands
 ORGANIZER;CN="Commit Freerun";PHONE=;WEBSITE="https://www.instagram.com/p/
  DcRgiYANfHd/?igsi=OHN2OHQzODZneDNt":MAILTO:info@commitfreerun.nl
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Map Jam
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261219
+UID:4274388
+DESCRIPTION:<p>Come and train with us all day on 19.12.2026 in our fairly 
+ new parkour gym “MAP” in Munich.&nbsp\;</p></br>\n<p>Important: The gy
+ m is open to the public\, which means it can be booked out\, spontaneous e
+ ntries are not guaranteed. Therefore\, get an online ticket on the <a rel=
+ "noopener noreferrer" target="_blank" href="https://shop.map.olympiapark.d
+ e/onlineshop/de/home"><strong>Munich Action Park website</strong></a> &nbs
+ p\;and choose the 3h session for 8€. Choose a starting time of your liki
+ ng\, but DO NOT come before your chosen starting time! Parkour jam guests 
+ are allowed to stay all day\, even if the ticket says only 3 hours. You ca
+  use all areas\, including Parkour\, Ninja Warrior\, Calisthenics and Boul
+ dering. The gym opens at 10:00 and closes at 20:00 - and I guess we will n
+ ot show up before midday\, to be honest. :D See you there! &lt\;3</p></br>
+ \n<p>If you’re coming from further away and coming for the weekend\, of 
+ course you can train in this gym on Friday (open till 22:00) and Sunday (o
+ pen 10 - 22:00) as well\, BUT to normal conditions\, it means each ticket 
+ gets you 3 hours of training on those days. :) We can’t offer accommodat
+ ion\, though\, so ask around \;)</p></br>\n<p>Price: 8€</p>\n<p>Food: no
+ t included</p>\n<p>Accomodation: not included\, ask locals</p>
+LOCATION:Spiridon-Louis-Ring 3\, 80809 München\, Germany
+ORGANIZER;CN="Free Arts of Movement, Matttma, MAP";PHONE=;WEBSITE="https:/
+ /shop.map.olympiapark.de/onlineshop/de/home":MAILTO:
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ice-H Jam
