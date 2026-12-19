@@ -8590,6 +8590,20 @@ LOCATION:Kopparbergsgatan 6C\, 214 44 Malmö\, Sweden
 ORGANIZER;CN=KIPA;PHONE=;WEBSITE=kipamagazine on instagram:MAILTO:
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bgi Jam
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+UID:4282130
+DESCRIPTION:<p>It's finally here!</p>\n<p>We're hosting a jam this Februar
+ y. Workshops and athletes will be announced soon!</p>\n<p>Hurry and grab a
+  spot!</p>\n<p><a rel="noopener noreferrer" target="_blank" href="https://
+ bgiakademiet.dk/camps-og-kurser/bgi-parkour-jam/"><strong>See the link </s
+ trong></a>🔗</p></br></br>
+LOCATION:Gramvej 3\, 8783 Hornsyld\, Denmark
+ORGANIZER;CN="BGI AKADEMIET";PHONE=;WEBSITE="https://bgiakademiet.dk/camps
+ -og-kurser/bgi-parkour-jam/":MAILTO:
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Gizmo Style Battles 2027
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270517

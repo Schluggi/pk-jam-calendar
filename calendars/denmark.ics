@@ -321,4 +321,18 @@ ORGANIZER;CN=Ollerup;PHONE=;WEBSITE="https://ollerup.dk/arrangement/parkou
  Bp9jgNu-Nu_82UxLrY9wdtuzTqAMkrrpoOW3k3NOJQ3Pu1nMDi9J1oqAe4sZV_aem_mRl8n0Wd
  Ji9l6Z_3tBdgaw":MAILTO:jl@ollerup.dk
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bgi Jam
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+UID:4282130
+DESCRIPTION:<p>It's finally here!</p>\n<p>We're hosting a jam this Februar
+ y. Workshops and athletes will be announced soon!</p>\n<p>Hurry and grab a
+  spot!</p>\n<p><a rel="noopener noreferrer" target="_blank" href="https://
+ bgiakademiet.dk/camps-og-kurser/bgi-parkour-jam/"><strong>See the link </s
+ trong></a>🔗</p></br></br>
+LOCATION:Gramvej 3\, 8783 Hornsyld\, Denmark
+ORGANIZER;CN="BGI AKADEMIET";PHONE=;WEBSITE="https://bgiakademiet.dk/camps
+ -og-kurser/bgi-parkour-jam/":MAILTO:
+END:VEVENT
 END:VCALENDAR
