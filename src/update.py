@@ -63,9 +63,14 @@ for event_data in data['events']:
 
     event['location'] = vText(event_data['venue']['address'])
 
-    if 'lat' in event_data['venue'] and 'long' in event_data['venue'] \
-            and event_data['venue']['lat'] and event_data['venue']['long']:
-        event.add('geo', (event_data["venue"]["lat"], event_data["venue"]["long"]))
+    venue = event_data['venue']
+    try:
+        lat, lon = float(venue.get('lat')), float(venue.get('long'))
+    except (TypeError, ValueError, OverflowError):
+        pass  # GEO is optional when the venue has no usable coordinates.
+    else:
+        if -90 <= lat <= 90 and -180 <= lon <= 180:
+            event.add('geo', (lat, lon))
 
     for cat in event_data['categories']:
         calendars[cat['name']].add_component(event)
