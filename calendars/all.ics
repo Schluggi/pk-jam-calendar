@@ -7150,18 +7150,6 @@ ORGANIZER;CN=;PHONE=;WEBSITE="https://www.instagram.com/p/DVx7-EvDEWs/?igs
  h=NDNremgzdjhqMDd1":MAILTO:
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pasta Jam
-DTSTART;VALUE=DATE:20260501
-DTEND;VALUE=DATE:20260501
-UID:3629971
-DESCRIPTION:<p>which city and more information coming soon! check their in
- stagram account @pastamoves for updates!</p>
-GEO:41.87194;12.4963655
-LOCATION:Italy
-ORGANIZER;CN="Pasta Moves";PHONE=;WEBSITE="https://www.instagram.com/p/C21
- 0eb7N2gi/?igsh=Z2tzZjJyaWlkb3V4":MAILTO:
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:North Nature Jam
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260504
@@ -7189,6 +7177,18 @@ DESCRIPTION:<p>The North Nature Jam takes place in a small\, cozy village
 LOCATION:Dorfstraße 106\, 25560 Aasbüttel
 ORGANIZER;CN="L[IF]E in Motion";PHONE=;WEBSITE="https://www.motionlife.spa
  ce/event-details/north-nature-jam-2026":MAILTO:Info@if-urbansports.de
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pasta Jam
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260501
+UID:3629971
+DESCRIPTION:<p>which city and more information coming soon! check their in
+ stagram account @pastamoves for updates!</p>
+GEO:41.87194;12.4963655
+LOCATION:Italy
+ORGANIZER;CN="Pasta Moves";PHONE=;WEBSITE="https://www.instagram.com/p/C21
+ 0eb7N2gi/?igsh=Z2tzZjJyaWlkb3V4":MAILTO:
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:One Mur Jam
@@ -7432,6 +7432,34 @@ ORGANIZER;CN=Parkour.dk;PHONE=;WEBSITE="https://www.facebook.com/share/1DY
  BhuPEfh/?mibextid=wwXIfr":MAILTO:cphparkourgathering@gmail.com
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Xdream
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260601
+UID:3678157
+DESCRIPTION:<p>This year we (the people of Twio X e.V.) are taking you bac
+ k to the streets. At our 6th Parkour Jam X Dream we are reconnecting with 
+ the simple days of the first traceurs. We are planning a chill weekend at 
+ an old urban area\, that offers lots of spots to explore. This Jam is for 
+ both kind of traceurs: the ones that love the sore muscles in the morning\
+ , because they have pushed their limits and the ones that take the streets
+  easy. &nbsp\;&nbsp\;</p></br>\n<p>Here are some highlights: &nbsp\;</p>\n
+ <p>+ Plenty of Spots incl boulder wall&nbsp\;</p>\n<p>+ Fruit flatrate thr
+ oughout the entire weekend + vegan catering: breakfast\, dinner&nbsp\;</p>
+ \n<p>+ Side quests: DIY-merch\, swimming in lake&nbsp\;</p>\n<p>+ Evening:
+  sauna\, cocktail bar (alc free)\, DJ Leandra\, Campfire&nbsp\;</p>\n<p>+ 
+ camping ground with cute animals and a lake&nbsp\;</p>\n<p>+ Upcycled merc
+ h &nbsp\;</p></br>\n<p>adress: Am Torhaus 8\, 04468 Markkleeberg &nbsp\;</
+ p></br>\n<p>- you need a tent and sleeping back -</p>\n<p>&nbsp\;you can b
+ uy lunch at the spot &nbsp\;</p></br>\n<p>save the date: May 29th - May 31
+ st 2026 &nbsp\;</p></br>\n<p>We are looking forward to seeing you in Leipz
+ ig!!! If you have questions don’t hesitate to contact us at xdream@twio-
+ x.de</p>\n<p>Form Submission</p></br>\n<p>Price: 15€</p>\n<p>Accomodatio
+ n: camping</p>\n<p>Food: all included</p>
+LOCATION:04 Leipzig\, Germany
+ORGANIZER;CN="Twio X e.V.";PHONE=;WEBSITE="https://twio-x.de/interessierte
+ /events/x-dream-2026/#nav":MAILTO:xdream@twio-x.de
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Xtreme Days Festival
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260601
@@ -7466,34 +7494,6 @@ DESCRIPTION:<p>A weekend full of movement\, connection\, and good vibes! W
 LOCATION:Uhlandstraße 2\, 79102 Freiburg im Breisgau\, Germany
 ORGANIZER;CN="Jugendbildungswerk Freiburg";PHONE=;WEBSITE=:MAILTO:zoe.kern
  10@gmx.de
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Xdream
-DTSTART;VALUE=DATE:20260529
-DTEND;VALUE=DATE:20260601
-UID:3678157
-DESCRIPTION:<p>This year we (the people of Twio X e.V.) are taking you bac
- k to the streets. At our 6th Parkour Jam X Dream we are reconnecting with 
- the simple days of the first traceurs. We are planning a chill weekend at 
- an old urban area\, that offers lots of spots to explore. This Jam is for 
- both kind of traceurs: the ones that love the sore muscles in the morning\
- , because they have pushed their limits and the ones that take the streets
-  easy. &nbsp\;&nbsp\;</p></br>\n<p>Here are some highlights: &nbsp\;</p>\n
- <p>+ Plenty of Spots incl boulder wall&nbsp\;</p>\n<p>+ Fruit flatrate thr
- oughout the entire weekend + vegan catering: breakfast\, dinner&nbsp\;</p>
- \n<p>+ Side quests: DIY-merch\, swimming in lake&nbsp\;</p>\n<p>+ Evening:
-  sauna\, cocktail bar (alc free)\, DJ Leandra\, Campfire&nbsp\;</p>\n<p>+ 
- camping ground with cute animals and a lake&nbsp\;</p>\n<p>+ Upcycled merc
- h &nbsp\;</p></br>\n<p>adress: Am Torhaus 8\, 04468 Markkleeberg &nbsp\;</
- p></br>\n<p>- you need a tent and sleeping back -</p>\n<p>&nbsp\;you can b
- uy lunch at the spot &nbsp\;</p></br>\n<p>save the date: May 29th - May 31
- st 2026 &nbsp\;</p></br>\n<p>We are looking forward to seeing you in Leipz
- ig!!! If you have questions don’t hesitate to contact us at xdream@twio-
- x.de</p>\n<p>Form Submission</p></br>\n<p>Price: 15€</p>\n<p>Accomodatio
- n: camping</p>\n<p>Food: all included</p>
-LOCATION:04 Leipzig\, Germany
-ORGANIZER;CN="Twio X e.V.";PHONE=;WEBSITE="https://twio-x.de/interessierte
- /events/x-dream-2026/#nav":MAILTO:xdream@twio-x.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Parkour Games 2026
@@ -7572,21 +7572,6 @@ LOCATION:Nuremberg\, Germany
 ORGANIZER;CN="Oldschool Grasshoppers";PHONE=;WEBSITE=:MAILTO:
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Proljetni Jam Zagreb
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260622
-UID:3864930
-DESCRIPTION:<p>This is an annual Croatian Jam held in Zagreb. No rules\, n
- o comps\, just vibes and jumps. Everyone's welcome\, there will be drinks\
- , music\, and sick challenges.&nbsp\;</p></br>\n<p>For any info / accomoda
- tion contact: 0953673949</p></br>\n<p>Food: not included</p>\n<p>Price: fr
- ee</p>
-LOCATION:Vladimira Ruždjaka\, 10000\, Zagreb\, Croatia
-ORGANIZER;CN="Parkour Hrvatska";PHONE=;WEBSITE="https://facebook.com/event
- s/s/proljetni-jam-zagreb-2026/1618709605872840/":MAILTO:pokupec.tree@gmail
- .com
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Amsterdam Summer Jam
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260622
@@ -7607,6 +7592,21 @@ ORGANIZER;CN="Quin Munki";PHONE=;WEBSITE="https://www.instagram.com/p/DXOq
  QFBDYna/?igsh=cW0yZHUxNnNhbjNh":MAILTO:
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Proljetni Jam Zagreb
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260622
+UID:3864930
+DESCRIPTION:<p>This is an annual Croatian Jam held in Zagreb. No rules\, n
+ o comps\, just vibes and jumps. Everyone's welcome\, there will be drinks\
+ , music\, and sick challenges.&nbsp\;</p></br>\n<p>For any info / accomoda
+ tion contact: 0953673949</p></br>\n<p>Food: not included</p>\n<p>Price: fr
+ ee</p>
+LOCATION:Vladimira Ruždjaka\, 10000\, Zagreb\, Croatia
+ORGANIZER;CN="Parkour Hrvatska";PHONE=;WEBSITE="https://facebook.com/event
+ s/s/proljetni-jam-zagreb-2026/1618709605872840/":MAILTO:pokupec.tree@gmail
+ .com
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Öpfv Jam & Contest Linz
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260620
@@ -7616,6 +7616,18 @@ GEO:nan;nan
 LOCATION:Zero Limits Trendsporthalle
 ORGANIZER;CN="Team Obsession";PHONE=;WEBSITE="https://www.teamobsession.at
  /summer_jam-info.html":MAILTO:info@teamobsession.at
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Heljam
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260629
+UID:3629970
+DESCRIPTION:<p>HELJAM returns!</p><br><p>To be updated\, follow their <a r
+ el="noopener noreferrer" target="_blank" href="https://www.instagram.com/h
+ eljamfinland/"><strong>instagram channel</strong></a>.</p>
+GEO:60.16985569999999;24.938379
+LOCATION:Helsinki\, Finland
+ORGANIZER;CN=;PHONE=;WEBSITE=:MAILTO:
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Big Street Session
@@ -7636,18 +7648,6 @@ DESCRIPTION:<p>After a year\, we are once again inviting you to the BIG ST
 LOCATION:Slnečné jazerá - sever\, 903 01 Senec\, Slovakia
 ORGANIZER;CN="Big street project";PHONE=;WEBSITE="https://bigstreetproject
  .sk":MAILTO:tomas@bigstreetproject.sk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Heljam
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260629
-UID:3629970
-DESCRIPTION:<p>HELJAM returns!</p><br><p>To be updated\, follow their <a r
- el="noopener noreferrer" target="_blank" href="https://www.instagram.com/h
- eljamfinland/"><strong>instagram channel</strong></a>.</p>
-GEO:60.16985569999999;24.938379
-LOCATION:Helsinki\, Finland
-ORGANIZER;CN=;PHONE=;WEBSITE=:MAILTO:
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:In Extremis Fam Summer 2026
@@ -7698,6 +7698,28 @@ ORGANIZER;CN="Rui Serrão";PHONE=;WEBSITE="https://www.instagram.com/ruiru
  igatopreci?igsh=MXhvcjNmNnY3ZmFkNA==":MAILTO:
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ceci N'Est Pas Un Jam
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260713
+UID:3774246
+DESCRIPTION:<p>- 3 day jam in Ghent&nbsp\;</p>\n<p>- bbq on Friday evening
+ \, brunch on saturday and sunday&nbsp\;</p>\n<p>- movienight on saturday +
+  afterparty&nbsp\;</p>\n<p>- workshops&nbsp\;</p>\n<p>- mini challenge hun
+ t</p></br>\n<p>For more details and information check our website (<a rel=
+ "noopener noreferrer" target="_blank" href="https://www.flowdegand.be/even
+ ts/ceci-nest-pas-un-jam-ambras-x-fdg">https://www.flowdegand.be/events/cec
+ i-nest-pas-un-jam-ambras-x-fdg</a><a rel="noopener noreferrer" target="_bl
+ ank" href="https://www.flowdegand.be/ceci-n-est-pas-un-stick)">)</a> and F
+ low De Gand IG page (<a rel="noopener noreferrer" target="_blank" href="ht
+ tps://www.instagram.com/flowdegand)">https://www.instagram.com/flowdegand)
+ </a>.</p></br>\n<p>Price: 40-70€</p>\n<p>Accomodation: Sports hall\, bri
+ ng your own mattress and sleeping bag</p>\n<p>Food: all inclusive</p>
+GEO:51.0500182;3.7303351
+LOCATION:Ghent\, Belgium
+ORGANIZER;CN="Flow De Gand & Ambras";PHONE=;WEBSITE="https://www.flowdegan
+ d.be/ceci-n-est-pas-un-stick":MAILTO:info@flowdegand.be
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Movers Jam V2
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260713
@@ -7730,28 +7752,6 @@ ORGANIZER;CN="Parkour Miramas";PHONE=;WEBSITE="https://www.parkour-miramas
  .com/":MAILTO:contact@parkourmiramas.fr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ceci N'Est Pas Un Jam
-DTSTART;VALUE=DATE:20260710
-DTEND;VALUE=DATE:20260713
-UID:3774246
-DESCRIPTION:<p>- 3 day jam in Ghent&nbsp\;</p>\n<p>- bbq on Friday evening
- \, brunch on saturday and sunday&nbsp\;</p>\n<p>- movienight on saturday +
-  afterparty&nbsp\;</p>\n<p>- workshops&nbsp\;</p>\n<p>- mini challenge hun
- t</p></br>\n<p>For more details and information check our website (<a rel=
- "noopener noreferrer" target="_blank" href="https://www.flowdegand.be/even
- ts/ceci-nest-pas-un-jam-ambras-x-fdg">https://www.flowdegand.be/events/cec
- i-nest-pas-un-jam-ambras-x-fdg</a><a rel="noopener noreferrer" target="_bl
- ank" href="https://www.flowdegand.be/ceci-n-est-pas-un-stick)">)</a> and F
- low De Gand IG page (<a rel="noopener noreferrer" target="_blank" href="ht
- tps://www.instagram.com/flowdegand)">https://www.instagram.com/flowdegand)
- </a>.</p></br>\n<p>Price: 40-70€</p>\n<p>Accomodation: Sports hall\, bri
- ng your own mattress and sleeping bag</p>\n<p>Food: all inclusive</p>
-GEO:51.0500182;3.7303351
-LOCATION:Ghent\, Belgium
-ORGANIZER;CN="Flow De Gand & Ambras";PHONE=;WEBSITE="https://www.flowdegan
- d.be/ceci-n-est-pas-un-stick":MAILTO:info@flowdegand.be
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Adapt V3
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260713
@@ -7766,37 +7766,6 @@ DESCRIPTION:<p>On July 11-12\, the streets of Enschede become your playgro
 LOCATION:Enschede\, Netherlands
 ORGANIZER;CN="Elevation Freerun";PHONE=;WEBSITE="https://www.instagram.com
  /reel/DWBXXYODHLp/?igsh=NnBjcnlnNGo1NGN1":MAILTO:
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Parkour Ulm Jam 26 (Streets Jam)
-DTSTART;VALUE=DATE:20260717
-DTEND;VALUE=DATE:20260721
-UID:3725453
-DESCRIPTION:<p>From 17.07.2026 to 20.07.2026 our Streets Parkour-Jam 2026 
- will take place in a beautiful garden with trampoline\, scaffolding and ba
- rbecue area! &nbsp\;</p></br>\n<p>You can spend the night either in a tent
-  or camp bed. Of course we will also provide food and drinks. Water is ava
- ilable around the clock and a delicious breakfast and dinner is also inclu
- ded. So you will wake up well rested after a fat training day to continue 
- the next day. &nbsp\;</p></br>\n<p>On Fridays and Saturdays\, we are out a
- nd about during the day in the spots in Ulm and there are workshops. On Sa
- turday afternoon there is a big sports tour and on Sunday\, if the weather
-  is good\, there is water action. In case of bad weather there is also the
-  possibility to train in the Einstein Gym. &nbsp\;</p></br>\n<p>If you hav
- e more time\, it’s worth to stay in Ulm until Monday the 20.07.\, becaus
- e the big „Nabada“ will take place (= the biggest event in Ulm/Neu-Ulm
-  – fusion of boat trip on the Danube\, club &amp\; water fight). From Su
- nday 19 July to Monday 20 July\, you can stay with us for free (you’ll n
- eed to sort out your own food on Monday)&nbsp\;</p></br>\n<p>Costs:&nbsp\;
- </p>\n<p>1 Day – 10€&nbsp\;</p>\n<p>2 Days – 20€&nbsp\;</p>\n<p>3 
- Days – 25€&nbsp\;</p>\n<p>Monday - 0 € &nbsp\;</p></br>\n<p>Upgrade 
- PREMIUM Jam-Ticket (only available until 05.07.2026): &nbsp\;– Jam-Ticke
- t + 29.99 € (includes Jam-T-Shirt)</p></br>\n<p>Accomodation: sign up fo
- r a bed or bring your own tent</p>\n<p>Food: all inclusive</p>
-GEO:48.3680782;9.9592634
-LOCATION:Am Hochsträß 8\, 89081 Ulm\, Germany
-ORGANIZER;CN="streets e.V.";PHONE=;WEBSITE="https://www.streets-ev.de/impr
- essum/":MAILTO:streets.ev@yahoo.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Streetmedia Social V4: London
@@ -7841,6 +7810,37 @@ ORGANIZER;CN=STREETMEDIA;PHONE=;WEBSITE="https://www.eventbrite.com/e/the-
  RuA2FlbQIxMQBzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAafCF1cappYn5G-Nk2R8FYhR
  tzIudmLYvNJcCE6AIFBy0cK4HkluyYToveXTxA_aem_Pg9yYVmXxHyi-gLdjXCGvg":MAILTO:
  HQ@streetmedia.store
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Parkour Ulm Jam 26 (Streets Jam)
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260721
+UID:3725453
+DESCRIPTION:<p>From 17.07.2026 to 20.07.2026 our Streets Parkour-Jam 2026 
+ will take place in a beautiful garden with trampoline\, scaffolding and ba
+ rbecue area! &nbsp\;</p></br>\n<p>You can spend the night either in a tent
+  or camp bed. Of course we will also provide food and drinks. Water is ava
+ ilable around the clock and a delicious breakfast and dinner is also inclu
+ ded. So you will wake up well rested after a fat training day to continue 
+ the next day. &nbsp\;</p></br>\n<p>On Fridays and Saturdays\, we are out a
+ nd about during the day in the spots in Ulm and there are workshops. On Sa
+ turday afternoon there is a big sports tour and on Sunday\, if the weather
+  is good\, there is water action. In case of bad weather there is also the
+  possibility to train in the Einstein Gym. &nbsp\;</p></br>\n<p>If you hav
+ e more time\, it’s worth to stay in Ulm until Monday the 20.07.\, becaus
+ e the big „Nabada“ will take place (= the biggest event in Ulm/Neu-Ulm
+  – fusion of boat trip on the Danube\, club &amp\; water fight). From Su
+ nday 19 July to Monday 20 July\, you can stay with us for free (you’ll n
+ eed to sort out your own food on Monday)&nbsp\;</p></br>\n<p>Costs:&nbsp\;
+ </p>\n<p>1 Day – 10€&nbsp\;</p>\n<p>2 Days – 20€&nbsp\;</p>\n<p>3 
+ Days – 25€&nbsp\;</p>\n<p>Monday - 0 € &nbsp\;</p></br>\n<p>Upgrade 
+ PREMIUM Jam-Ticket (only available until 05.07.2026): &nbsp\;– Jam-Ticke
+ t + 29.99 € (includes Jam-T-Shirt)</p></br>\n<p>Accomodation: sign up fo
+ r a bed or bring your own tent</p>\n<p>Food: all inclusive</p>
+GEO:48.3680782;9.9592634
+LOCATION:Am Hochsträß 8\, 89081 Ulm\, Germany
+ORGANIZER;CN="streets e.V.";PHONE=;WEBSITE="https://www.streets-ev.de/impr
+ essum/":MAILTO:streets.ev@yahoo.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Parkour Camp Gütersloh
@@ -8054,22 +8054,6 @@ ORGANIZER;CN="KS Movement";PHONE=;WEBSITE="https://ksmovement.pl/mfp-2026/
  ement.pl
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Blackberry Jam
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260822
-UID:3913849
-DESCRIPTION:<p>We want to invite you all to Blackberry jam on the 22nd of 
- August at Southease bridge. There’ll be jumps\, music\, BBQ a little scr
- eening and much more. We’ll give you all the info you need in the next w
- eeks but for now save the date and hopefully see you there ✨<br>\nHazal\
- , Stani\, Lisa</p></br>\n<p>Price: free</p>\n<p>Food: BBQ</p>\n<p>Accomoda
- tion: not sure\, reach out to the organisers</p>
-LOCATION:Brighton\, Brighton and Hove\, UK
-ORGANIZER;CN="Lisa, Stani, Hazal";PHONE=;WEBSITE="https://www.instagram.co
- m/p/DavPqUSNOhV/?igsh=MTF4NnI1ZDlpeGQyaA%3D%3D&ig_mid=6BF7FDF5-E12F-4458-9
- 023-46504429D497&utm_source=igweb":MAILTO:
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Laatzener Parkour Camp (Lpc)
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260824
@@ -8099,6 +8083,22 @@ UID:3634487
 DESCRIPTION:<p>save the date</p>
 LOCATION:Sankt Martin im Innkreis\, Austria
 ORGANIZER;CN="Team Unleashed";PHONE=;WEBSITE=:MAILTO:teamunleashed@gmx.at
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blackberry Jam
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260822
+UID:3913849
+DESCRIPTION:<p>We want to invite you all to Blackberry jam on the 22nd of 
+ August at Southease bridge. There’ll be jumps\, music\, BBQ a little scr
+ eening and much more. We’ll give you all the info you need in the next w
+ eeks but for now save the date and hopefully see you there ✨<br>\nHazal\
+ , Stani\, Lisa</p></br>\n<p>Price: free</p>\n<p>Food: BBQ</p>\n<p>Accomoda
+ tion: not sure\, reach out to the organisers</p>
+LOCATION:Brighton\, Brighton and Hove\, UK
+ORGANIZER;CN="Lisa, Stani, Hazal";PHONE=;WEBSITE="https://www.instagram.co
+ m/p/DavPqUSNOhV/?igsh=MTF4NnI1ZDlpeGQyaA%3D%3D&ig_mid=6BF7FDF5-E12F-4458-9
+ 023-46504429D497&utm_source=igweb":MAILTO:
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Swings 'N Other Things
@@ -8192,6 +8192,20 @@ ORGANIZER;CN="Social Kick Movement";PHONE=;WEBSITE=:MAILTO:@socialkickmove
  ment
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Wrocław Takeover
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260919
+UID:3913850
+DESCRIPTION:<p>Crappy Boiz are back with WROCŁAW TAKEOVER 2<br>\n<br>\nWh
+ at’s waiting for you:<br>\n<br>\n-Two days of jammin in Wrocław<br>\n-S
+ treet challenges for everyone<br>\n-Side quests with prizes <br>\n-screeni
+ ngs <br>\n-Afterparty<br>\n-Crappy pop-up shop<br>\n<br>\nsave the date 19
+ .09-20.09<br>\n<br>\nMORE INFO SOON</p>
+LOCATION:Wrocław\, Poland
+ORGANIZER;CN="Crappy Boiz";PHONE=;WEBSITE="https://www.instagram.com/p/Das
+ aOC6gwvH/?igsh=MWx6dHBjMjB1eHZ2Zw%3D%3D":MAILTO:
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Most Wanted Jam
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260921
@@ -8212,20 +8226,6 @@ DESCRIPTION:<p>Erste Ausgabe des „MOST WANTED JAM“</p></br>\n<p>Eine z
 LOCATION:Amstetten\, Austria
 ORGANIZER;CN="Simon Wöginger";PHONE=;WEBSITE=@simon_woegi:MAILTO:woeginge
  rsimon1999@gmail.com
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wrocław Takeover
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260919
-UID:3913850
-DESCRIPTION:<p>Crappy Boiz are back with WROCŁAW TAKEOVER 2<br>\n<br>\nWh
- at’s waiting for you:<br>\n<br>\n-Two days of jammin in Wrocław<br>\n-S
- treet challenges for everyone<br>\n-Side quests with prizes <br>\n-screeni
- ngs <br>\n-Afterparty<br>\n-Crappy pop-up shop<br>\n<br>\nsave the date 19
- .09-20.09<br>\n<br>\nMORE INFO SOON</p>
-LOCATION:Wrocław\, Poland
-ORGANIZER;CN="Crappy Boiz";PHONE=;WEBSITE="https://www.instagram.com/p/Das
- aOC6gwvH/?igsh=MWx6dHBjMjB1eHZ2Zw%3D%3D":MAILTO:
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Steel City Jam
@@ -8291,22 +8291,6 @@ ORGANIZER;CN="Parkourhalle Lani";PHONE=;WEBSITE=www.parkourhalle-lani.de:M
  AILTO:
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Autumn Jam Stamboliyski
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261024
-UID:4091781
-DESCRIPTION:<p>On the 24th of October we will have a jam at the parkour pa
- rk in Stamboliyski\, Bulgaria. The starting time is 10:00 AM. We try to ha
- ve at least 2 jams a year across Bulgaria to stay in touch with old friend
- s and meet new faces. We will be really happy if you come to train with us
-  and visit our country.</p></br>\n<p>Price: free</p>\n<p>Food: not include
- d</p>\n<p>Accomodation: No (but let us know if you are coming and we will 
- try to host you)</p>
-LOCATION:4210\, Bulgaria
-ORGANIZER;CN="Valentina Lilova, Nikola Harapov, Recreate parkour";PHONE=;W
- EBSITE=:MAILTO:valentina.lilova98@gmail.com
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Rt - Malaga
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261026
@@ -8330,6 +8314,22 @@ LOCATION:Málaga\, Province of Málaga\, Spain
 ORGANIZER;CN="Parkour Movers, DAPP, Team Coast, Parkour Costa del Sol und 
  PEPADD";PHONE=;WEBSITE="https://clasesdeparkour.es/rt-parkour-malaga/":MAI
  LTO:eggert-frederick@web.de
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Autumn Jam Stamboliyski
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261024
+UID:4091781
+DESCRIPTION:<p>On the 24th of October we will have a jam at the parkour pa
+ rk in Stamboliyski\, Bulgaria. The starting time is 10:00 AM. We try to ha
+ ve at least 2 jams a year across Bulgaria to stay in touch with old friend
+ s and meet new faces. We will be really happy if you come to train with us
+  and visit our country.</p></br>\n<p>Price: free</p>\n<p>Food: not include
+ d</p>\n<p>Accomodation: No (but let us know if you are coming and we will 
+ try to host you)</p>
+LOCATION:4210\, Bulgaria
+ORGANIZER;CN="Valentina Lilova, Nikola Harapov, Recreate parkour";PHONE=;W
+ EBSITE=:MAILTO:valentina.lilova98@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ollerup Parkour Week & Jam
@@ -8527,6 +8527,21 @@ ORGANIZER;CN=HTOWN;PHONE=;WEBSITE="https://www.instagram.com/p/Debzb-kIv-J
  /?vrfl=MTk0dzE2Mm0xcjZpZQ%3D%3D":MAILTO:
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Frankfurt Streetjam
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270101
+UID:4291188
+DESCRIPTION:<p>The Frankfurt Parkour Community is looking forward to kicki
+ ng off the new year with you\, full of energy! On January 1\, 2027\, we’
+ ll meet at 1:00 p.m. at the iconic tax office. Come join us for an active 
+ start to the new year! Good vibes only and high-quality ParkourTV guarante
+ ed!&nbsp\;</p></br>\n<p>Price: free</p>\n<p>Accomodation: ask locals</p>\n
+ <p>Food: not included</p>
+LOCATION:An der Hauptwache\, 60313 Frankfurt am Main\, Germany
+ORGANIZER;CN=ParkourFrankfurt;PHONE=;WEBSITE="https://www.instagram.com/p/
+ DghdxEZAnFj/?hvrq=MXNjOTVhNWhhbXZwcw%3D%3D":MAILTO:
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Xjam Winter 27
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
@@ -8602,6 +8617,28 @@ DESCRIPTION:<p>It's finally here!</p>\n<p>We're hosting a jam this Februar
 LOCATION:Gramvej 3\, 8783 Hornsyld\, Denmark
 ORGANIZER;CN="BGI AKADEMIET";PHONE=;WEBSITE="https://bgiakademiet.dk/camps
  -og-kurser/bgi-parkour-jam/":MAILTO:
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nordic Parkour Championships
+DTSTART:20270227T120000
+DTEND:20270301T130000
+UID:4291186
+DESCRIPTION:<p>Show MoreThe Nordic Parkour Championship 2026 will be held 
+ the 27-28 February in Malmö\, Sweden\, at the Malmö Parkourklubb parkour
+  gym! This is a competition aimed to once again bring together all of the 
+ Nordics best athletes to fight for the title of Nordic Champion.During the
+  Nordic Parkour Championships we will have a competition for each discipli
+ ne: Skill\, Speed and Style. They will each have a Men's\, Women's and You
+ th (12-15y/o) division and podiums.The event will include a Jam on Friday 
+ 26th Feb for anyone who wants to join and train\, and the entry is include
+ d in the competition fee. If you are only here to spectate the competition
+ \, you will need to buy the separate Jam ticket for 100 SEK\, in addition 
+ to your spectator ticket for the weekend.Malmö Parkourklubb offers a Slee
+ p Over Ticket for 200 SEK\, for anyone who wishes to stay over.</p></br></
+ br>
+LOCATION:Kopparbergsgatan 6C\, 214 44 Malmö\, Sweden
+ORGANIZER;CN="Malmö ParkourKlubb";PHONE=;WEBSITE="https://www.malmoparkou
+ r.se/event-details/nordic-parkour-championship-2027":MAILTO:
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gizmo Style Battles 2027

@@ -287,4 +287,26 @@ DESCRIPTION:<p>Join KIPA at Malmö ParkourKlubb in Sweden for a weekend fu
 LOCATION:Kopparbergsgatan 6C\, 214 44 Malmö\, Sweden
 ORGANIZER;CN=KIPA;PHONE=;WEBSITE=kipamagazine on instagram:MAILTO:
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nordic Parkour Championships
+DTSTART:20270227T120000
+DTEND:20270301T130000
+UID:4291186
+DESCRIPTION:<p>Show MoreThe Nordic Parkour Championship 2026 will be held 
+ the 27-28 February in Malmö\, Sweden\, at the Malmö Parkourklubb parkour
+  gym! This is a competition aimed to once again bring together all of the 
+ Nordics best athletes to fight for the title of Nordic Champion.During the
+  Nordic Parkour Championships we will have a competition for each discipli
+ ne: Skill\, Speed and Style. They will each have a Men's\, Women's and You
+ th (12-15y/o) division and podiums.The event will include a Jam on Friday 
+ 26th Feb for anyone who wants to join and train\, and the entry is include
+ d in the competition fee. If you are only here to spectate the competition
+ \, you will need to buy the separate Jam ticket for 100 SEK\, in addition 
+ to your spectator ticket for the weekend.Malmö Parkourklubb offers a Slee
+ p Over Ticket for 200 SEK\, for anyone who wishes to stay over.</p></br></
+ br>
+LOCATION:Kopparbergsgatan 6C\, 214 44 Malmö\, Sweden
+ORGANIZER;CN="Malmö ParkourKlubb";PHONE=;WEBSITE="https://www.malmoparkou
+ r.se/event-details/nordic-parkour-championship-2027":MAILTO:
+END:VEVENT
 END:VCALENDAR
